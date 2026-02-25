@@ -1,0 +1,33 @@
+# Datasets
+data/
+*.csv
+*.parquet
+
+# Credentials
+kaggle.json
+.kaggle/
+
+# Hadoop Binaries
+hadoop/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+.env
+
+# Logs
+*.log
+
+# Spark/Hadoop Temp Files
+.sparkStaging/
+metastore_db/
+derby.log
+checkpoint/
+
+# IDEs
+.vscode/
+.idea/
