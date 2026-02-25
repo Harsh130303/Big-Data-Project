@@ -1,6 +1,7 @@
 # Datasets
 data/
 *.csv
+!summary_funnel.csv
 *.parquet
 
 # Credentials
